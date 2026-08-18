@@ -1,0 +1,34 @@
+JENKINS REMOTING CONFIGURATION
+
+Project: Jenkins Remoting
+Agent Name: Ubuntu-Agent-2
+
+Controller:
+Windows Machine
+
+Agent:
+Ubuntu Linux VM
+
+Architecture:
+Linux amd64
+
+Remote Root Directory:
+/home/amna/jenkins-agent
+
+Number of Executors:
+1
+
+Launch Method:
+Launch agents by connecting them to the controller
+
+Connection:
+WebSocket
+
+Jenkins URL:
+http://192.168.119.1:8080/
+
+Status:
+Agent is connected
+
+Purpose:
+The Ubuntu machine is configured as a remote Jenkins agent so that Jenkins can execute jobs on a separate machine.
